@@ -1,0 +1,26 @@
+:root {
+  --frame: #fff; /* boja okvira oko canvasa */
+}
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  background: rgb(234, 129, 182);                /* PLAVA pozadina izvan canvasa */
+  color: #f8fafc;                      /* svijetli tekst radi kontrasta */
+  font: 16px/1.4 Helvetica, Verdana, Arial, sans-serif;
+  display: grid;
+  place-items: center;                 /* centriraj canvas i footer */
+}
+
+/* Canvas okvir i pozadina po zadatku */
+.stage {
+  border: 5px solid var(--frame);      /* bijeli rub širine 5 px */
+  background: #000;                  /* crna pozadina canvasa */
+  box-sizing: content-box;
+  image-rendering: pixelated;          /* oštriji prikaz kvadratne loptice */
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+
